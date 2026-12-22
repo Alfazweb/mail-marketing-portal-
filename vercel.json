@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/index.js" },
+    { "source": "/help/app-password", "destination": "/api/index.js" },
+    { "source": "/video", "destination": "/api/index.js" },
+    { "source": "/((?!.*\\..*).*)", "destination": "/index.html" }
+  ]
+}

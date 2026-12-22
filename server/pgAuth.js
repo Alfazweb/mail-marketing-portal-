@@ -106,13 +106,27 @@ export function getDbStatus() {
   return { connected: dbReady, schema: 'mail_marketing', error: lastDbError };
 }
 
+let initPromise = null;
+
+export async function ensureMailMarketingDb() {
+  if (dbReady && pool) return true;
+  if (!initPromise) {
+    initPromise = initMailMarketingDb().finally(() => {
+      initPromise = null;
+    });
+  }
+  return initPromise;
+}
+
 export async function findUserByEmail(email) {
+  await ensureMailMarketingDb();
   if (!dbReady || !pool) return null;
   const r = await pool.query(`SELECT * FROM mail_marketing.users WHERE LOWER(email) = LOWER($1) LIMIT 1`, [email]);
   return r.rows[0] || null;
 }
 
 export async function createUser({ id, name, email, password }) {
+  await ensureMailMarketingDb();
   if (!dbReady || !pool) throw new Error('Database not connected yet.');
   const passwordHash = hashPassword(password);
   const r = await pool.query(

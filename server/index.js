@@ -7,7 +7,7 @@ import { fileURLToPath } from 'url';
 import { loadDb, saveDb, uid, addLog } from './db.js';
 import { buildLeadPulseTemplateHtml, buildGeneralOutreachTemplateHtml } from './templates.js';
 import { verifyGmailSender, createGmailTransporter, startCampaignWorker, stopCampaignWorker, resumeRunningCampaignsOnBoot } from './engine.js';
-import { initMailMarketingDb, getDbStatus, findUserByEmail, createUser, verifyPassword, hashPassword, signToken, verifyToken, syncStateSnapshot } from './pgAuth.js';
+import { initMailMarketingDb, ensureMailMarketingDb, getDbStatus, findUserByEmail, createUser, verifyPassword, hashPassword, signToken, verifyToken, syncStateSnapshot } from './pgAuth.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -45,6 +45,7 @@ function sanitizeSender(s) {
 // ---------- Auth (Isolated Supabase schema: mail_marketing.users) ----------
 app.post('/api/auth/signup', async (req, res) => {
   try {
+    await ensureMailMarketingDb();
     const { name, email, password } = req.body;
     if (!name?.trim() || !email?.includes('@') || !password || password.length < 6) {
       return res.status(400).json({ error: 'Name, valid email, and password (6+ chars) are required.' });
@@ -76,6 +77,7 @@ app.post('/api/auth/signup', async (req, res) => {
 
 app.post('/api/auth/login', async (req, res) => {
   try {
+    await ensureMailMarketingDb();
     const { email, password } = req.body;
     if (!email?.includes('@') || !password) {
       return res.status(400).json({ error: 'Email and password are required.' });
@@ -120,7 +122,8 @@ app.post('/api/db/sync', async (req, res) => {
 });
 
 // ---------- State / Dashboard Bootstrap ----------
-app.get('/api/state', (req, res) => {
+app.get('/api/state', async (req, res) => {
+  await ensureMailMarketingDb();
   const db = loadDb();
   const totalCapacity = db.senders.reduce((sum, s) => sum + Number(s.dailyLimit || 0), 0);
   const totalSentToday = db.senders.reduce((sum, s) => sum + Number(s.sentToday || 0), 0);
@@ -1383,8 +1386,12 @@ if (fs.existsSync(distDir)) {
   });
 }
 
-app.listen(PORT, () => {
-  console.log(`LeadPulse MailOps Portal running at http://localhost:${PORT}`);
-  resumeRunningCampaignsOnBoot();
-  initMailMarketingDb().catch(() => {});
-});
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => {
+    console.log(`LeadPulse MailOps Portal running at http://localhost:${PORT}`);
+    resumeRunningCampaignsOnBoot();
+    initMailMarketingDb().catch(() => {});
+  });
+}
+
+export default app;

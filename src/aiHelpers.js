@@ -9,7 +9,11 @@ export function analyzeDeliverability(subject = '', html = '') {
   const issues = [];
   let score = 100;
   const subLower = subject.toLowerCase();
-  const plain = html.replace(/<[^>]+>/g, ' ').toLowerCase();
+  const plain = html
+    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .toLowerCase();
 
   if (!subject.trim()) {
     score -= 30;

@@ -1,11 +1,12 @@
 export const GLOBAL_AI_LOGO = 'https://globalai.ayurrishi.in/global-ai-ayurrishi-logo.jpg';
+export const DEFAULT_APP_BASE_URL = (process.env.APP_URL || 'https://mail-marketing-portal.vercel.app').replace(/\/$/, '');
 
 export function buildLeadPulseTemplateHtml({
-  videoPageUrl = 'http://localhost:3050/video',
-  videoSrcUrl = 'http://localhost:3050/leadpulse-demo.mp4',
-  heroImgUrl = 'http://localhost:3050/leadpulse-hero.svg',
-  workflowImgUrl = 'http://localhost:3050/leadpulse-workflow.svg',
-  videoPosterUrl = 'http://localhost:3050/leadpulse-video-thumb.svg',
+  videoPageUrl = `${DEFAULT_APP_BASE_URL}/video`,
+  videoSrcUrl = `${DEFAULT_APP_BASE_URL}/leadpulse-demo.mp4`,
+  heroImgUrl = `${DEFAULT_APP_BASE_URL}/leadpulse-hero.svg`,
+  workflowImgUrl = `${DEFAULT_APP_BASE_URL}/leadpulse-workflow.svg`,
+  videoPosterUrl = `${DEFAULT_APP_BASE_URL}/leadpulse-video-thumb.svg`,
   whatsappNumber = '+91 93102 56515',
   whatsappHref = 'https://wa.me/919310256515?text=DEMO%20-%20LeadPulse%20AI',
   websiteUrl = 'https://globalai.ayurrishi.in/',
@@ -157,6 +158,7 @@ export function buildLeadPulseTemplateHtml({
                       WhatsApp: <a href="${whatsappHref}" style="color:#93c5fd;text-decoration:none;">${whatsappNumber}</a> &nbsp;|&nbsp;
                       Web: <a href="${websiteUrl}" style="color:#93c5fd;text-decoration:none;">globalai.ayurrishi.in</a>
                     </div>
+                    <div style="font-size:10.5px;color:#64748b;margin-top:6px;">Reply &ldquo;STOP&rdquo; to opt out of future emails.</div>
                   </td>
                   <td align="right" valign="middle">
                     <img src="${GLOBAL_AI_LOGO}" alt="${footerCompany}" width="32" height="32" style="width:32px;height:32px;border-radius:7px;" />

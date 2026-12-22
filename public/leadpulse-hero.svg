@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="55%" stop-color="#0a122e"/>
+      <stop offset="100%" stop-color="#06194a"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="72%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#022ac0" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#050814" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="22%" cy="80%" r="42%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#050814" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.82"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.28"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="520" fill="url(#bg)"/>
+  <rect width="1200" height="520" fill="url(#grid)"/>
+  <rect width="1200" height="520" fill="url(#glow1)"/>
+  <rect width="1200" height="520" fill="url(#glow2)"/>
+
+  <!-- Left Headline Copy -->
+  <g transform="translate(72, 130)">
+    <rect x="0" y="0" width="176" height="28" rx="14" fill="#022ac0" fill-opacity="0.32" stroke="#3b82f6" stroke-opacity="0.45"/>
+    <circle cx="16" cy="14" r="4" fill="#38bdf8"/>
+    <text x="29" y="18.5" fill="#93c5fd" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">LEADPULSE AI</text>
+
+    <text x="0" y="88" fill="#ffffff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="-1.6">Automate Calls,</text>
+    <text x="0" y="144" fill="#ffffff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="-1.6">WhatsApp &amp;</text>
+    <text x="0" y="200" fill="#60a5fa" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="-1.6">Payments.</text>
+
+    <text x="0" y="246" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="400">One autonomous engine. Zero missed leads.</text>
+  </g>
+
+  <!-- Right Glassmorphic Command Hub -->
+  <g transform="translate(598, 56)">
+    <!-- Main Dashboard Card -->
+    <rect x="0" y="0" width="530" height="316" rx="18" fill="url(#cardGrad)" stroke="#334155" stroke-width="1.2"/>
+    <!-- Window Dots -->
+    <circle cx="24" cy="24" r="4.5" fill="#475569"/>
+    <circle cx="40" cy="24" r="4.5" fill="#475569"/>
+    <circle cx="56" cy="24" r="4.5" fill="#475569"/>
+    <rect x="82" y="18" width="140" height="12" rx="6" fill="#1e293b"/>
+    <rect x="440" y="16" width="66" height="18" rx="9" fill="#059669" fill-opacity="0.22" stroke="#10b981" stroke-opacity="0.5"/>
+    <circle cx="452" cy="25" r="3" fill="#34d399"/>
+    <text x="462" y="29" fill="#6ee7b7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700">LIVE</text>
+
+    <line x1="0" y1="46" x2="530" y2="46" stroke="#334155" stroke-opacity="0.6"/>
+
+    <!-- KPI Row -->
+    <g transform="translate(24, 66)">
+      <rect x="0" y="0" width="152" height="72" rx="12" fill="#0b1224" stroke="#1e293b"/>
+      <text x="16" y="26" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="500">AI Calls Qualified</text>
+      <text x="16" y="54" fill="#ffffff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">1,284</text>
+      <text x="104" y="52" fill="#34d399" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="700">+38%</text>
+
+      <rect x="165" y="0" width="152" height="72" rx="12" fill="#0b1224" stroke="#1e293b"/>
+      <text x="181" y="26" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="500">WhatsApp Replies</text>
+      <text x="181" y="54" fill="#ffffff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">94.2%</text>
+
+      <rect x="330" y="0" width="152" height="72" rx="12" fill="#0b1224" stroke="#1e293b"/>
+      <text x="346" y="26" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="500">Recovered</text>
+      <text x="346" y="54" fill="#60a5fa" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="700">&#8377;4.8L</text>
+    </g>
+
+    <!-- Smooth Area Chart -->
+    <g transform="translate(24, 158)">
+      <path d="M 0 116 L 60 102 L 122 108 L 184 78 L 246 84 L 308 50 L 370 58 L 432 28 L 482 12 L 482 132 L 0 132 Z" fill="url(#areaGrad)"/>
+      <path d="M 0 116 L 60 102 L 122 108 L 184 78 L 246 84 L 308 50 L 370 58 L 432 28 L 482 12" fill="none" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="482" cy="12" r="5" fill="#60a5fa"/>
+      <circle cx="482" cy="12" r="10" fill="#3b82f6" fill-opacity="0.28"/>
+    </g>
+  </g>
+
+  <!-- Floating AI Voice Pill -->
+  <g transform="translate(556, 392)">
+    <rect x="0" y="0" width="276" height="76" rx="16" fill="#0f172a" stroke="#2563eb" stroke-opacity="0.55" stroke-width="1.2"/>
+    <circle cx="38" cy="38" r="18" fill="#022ac0"/>
+    <g fill="#ffffff">
+      <rect x="30" y="33" width="3" height="10" rx="1.5"/>
+      <rect x="36.5" y="27" width="3" height="22" rx="1.5"/>
+      <rect x="43" y="31" width="3" height="14" rx="1.5"/>
+    </g>
+    <text x="68" y="34" fill="#ffffff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">AI Voice Calling</text>
+    <text x="68" y="53" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11.5">Qualifying lead in real time...</text>
+  </g>
+
+  <!-- Floating Payment Recovery Pill -->
+  <g transform="translate(852, 392)">
+    <rect x="0" y="0" width="276" height="76" rx="16" fill="#0f172a" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.2"/>
+    <circle cx="38" cy="38" r="18" fill="#059669" fill-opacity="0.22" stroke="#10b981" stroke-opacity="0.6"/>
+    <path d="M31 38.5l4.5 4.5 9.5-10" fill="none" stroke="#34d399" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="68" y="34" fill="#ffffff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700">Payment Recovered</text>
+    <text x="68" y="53" fill="#6ee7b7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11.5">Auto-reminder cleared invoice</text>
+  </g>
+</svg>

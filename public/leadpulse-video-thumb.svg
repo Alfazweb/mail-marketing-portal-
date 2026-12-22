@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620">
+  <defs>
+    <linearGradient id="vbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="50%" stop-color="#0b1536"/>
+      <stop offset="100%" stop-color="#070d20"/>
+    </linearGradient>
+    <radialGradient id="vglow" cx="50%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#050814" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="620" fill="url(#vbg)"/>
+  <rect width="1200" height="620" fill="url(#vglow)"/>
+
+  <!-- Subtle Background UI Wireframes -->
+  <g opacity="0.22" stroke="#60a5fa" stroke-width="1.2" fill="none">
+    <rect x="90" y="80" width="320" height="190" rx="14"/>
+    <rect x="790" y="80" width="320" height="190" rx="14"/>
+    <rect x="140" y="360" width="920" height="170" rx="14"/>
+    <path d="M180 480 L320 440 L470 460 L640 400 L820 420 L1020 380" stroke-width="2.5"/>
+  </g>
+
+  <!-- Play Button -->
+  <circle cx="600" cy="285" r="76" fill="#022ac0" fill-opacity="0.32"/>
+  <circle cx="600" cy="285" r="56" fill="#ffffff"/>
+  <polygon points="586,258 586,312 630,285" fill="#022ac0"/>
+
+  <!-- Minimal Caption -->
+  <text x="600" y="408" text-anchor="middle" fill="#ffffff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="-0.6">See LeadPulse AI in Action</text>
+  <text x="600" y="446" text-anchor="middle" fill="#93c5fd" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="500" letter-spacing="0.8">PRODUCT WALKTHROUGH &middot; GLOBAL AI AYURRISHI</text>
+</svg>

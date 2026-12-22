@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260">
+  <defs>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#022ac0" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#2563eb" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#022ac0" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" fill="#ffffff"/>
+
+  <!-- Connector Line -->
+  <line x1="150" y1="102" x2="1050" y2="102" stroke="url(#flow)" stroke-width="2.5" stroke-dasharray="6 6"/>
+
+  <!-- Step 1: AI Voice -->
+  <g transform="translate(50, 34)">
+    <rect x="0" y="0" width="248" height="192" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+    <circle cx="124" cy="68" r="34" fill="#eef2ff" stroke="#c7d2fe"/>
+    <g fill="#022ac0">
+      <rect x="110" y="61" width="5" height="14" rx="2.5"/>
+      <rect x="118.5" y="51" width="5" height="34" rx="2.5"/>
+      <rect x="127" y="56" width="5" height="24" rx="2.5"/>
+      <rect x="135.5" y="63" width="5" height="10" rx="2.5"/>
+    </g>
+    <text x="124" y="132" text-anchor="middle" fill="#09090b" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">AI Voice Calling</text>
+    <text x="124" y="156" text-anchor="middle" fill="#64748b" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5">Auto-dial &amp; qualify leads</text>
+  </g>
+
+  <!-- Step 2: WhatsApp -->
+  <g transform="translate(334, 34)">
+    <rect x="0" y="0" width="248" height="192" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+    <circle cx="124" cy="68" r="34" fill="#ecfdf5" stroke="#a7f3d0"/>
+    <path d="M108 67a16 16 0 0 1 28-10 15.5 15.5 0 0 1-14 23l-12 4 3-10a15.8 15.8 0 0 1-5-7z" fill="none" stroke="#059669" stroke-width="2.6" stroke-linejoin="round"/>
+    <circle cx="118" cy="65" r="2" fill="#059669"/>
+    <circle cx="124" cy="65" r="2" fill="#059669"/>
+    <circle cx="130" cy="65" r="2" fill="#059669"/>
+    <text x="124" y="132" text-anchor="middle" fill="#09090b" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">WhatsApp Flows</text>
+    <text x="124" y="156" text-anchor="middle" fill="#64748b" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5">Zero-effort smart follow-ups</text>
+  </g>
+
+  <!-- Step 3: Payment Recovery -->
+  <g transform="translate(618, 34)">
+    <rect x="0" y="0" width="248" height="192" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+    <circle cx="124" cy="68" r="34" fill="#eef2ff" stroke="#c7d2fe"/>
+    <rect x="104" y="56" width="40" height="26" rx="5" fill="none" stroke="#022ac0" stroke-width="2.5"/>
+    <line x1="104" y1="64" x2="144" y2="64" stroke="#022ac0" stroke-width="2.5"/>
+    <path d="M119 73l3 3 6-6" fill="none" stroke="#022ac0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="124" y="132" text-anchor="middle" fill="#09090b" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">Payment Recovery</text>
+    <text x="124" y="156" text-anchor="middle" fill="#64748b" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5">Automated due reminders</text>
+  </g>
+
+  <!-- Step 4: Smart Dashboard -->
+  <g transform="translate(902, 34)">
+    <rect x="0" y="0" width="248" height="192" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+    <circle cx="124" cy="68" r="34" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <rect x="108" y="70" width="7" height="14" rx="2" fill="#0f172a" fill-opacity="0.45"/>
+    <rect x="120.5" y="61" width="7" height="23" rx="2" fill="#022ac0" fill-opacity="0.75"/>
+    <rect x="133" y="52" width="7" height="32" rx="2" fill="#022ac0"/>
+    <text x="124" y="132" text-anchor="middle" fill="#09090b" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">Smart Dashboard</text>
+    <text x="124" y="156" text-anchor="middle" fill="#64748b" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5">Track leads &amp; revenue live</text>
+  </g>
+</svg>
